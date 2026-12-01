@@ -1,0 +1,27 @@
+# Dependencias y compilaciones locales
+vendor/
+var/
+public/bundles/
+public/assets/
+assets/vendor/
+node_modules/
+composer.phar
+
+# Git e IDE (PhpStorm / VSCode)
+.git/
+.gitignore
+.idea/
+.vscode/
+
+# Secretos y entorno local
+.env.local
+.env.*.local
+.env.docker
+
+# Datos de usuario
+public/uploads/*
+!public/uploads/.gitkeep
+
+# Documentación y varios
+README.md
+*.pdf
